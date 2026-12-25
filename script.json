@@ -1,0 +1,15 @@
+{
+  "name": "SngxGBA",
+  "localizedNames": {
+    "zh": "GBA 模拟器"
+  },
+  "description": "Scripting 内的 GBA 模拟器：gbajs2 纯 JS 核心，内置开源自制游戏 Minicraft，可载入自己的 .gba/.zip 游戏，虚拟手柄含 L/R，带声音（被电话等打断后自动恢复）。无 Pro 功能。",
+  "version": "0.3.5",
+  "entry": "index.tsx",
+  "runInApp": true,
+  "icon": "gamecontroller.fill",
+  "color": "#5B8CFF",
+  "author": {
+    "name": "少年歌行"
+  }
+}
