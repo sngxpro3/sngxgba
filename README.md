@@ -4,7 +4,7 @@ Scripting 内的 GBA 模拟器（无需 Pro、离线运行、不联网）。作�
 
 ## 一键导入
 
-https://scripting.fun/import_scripts?urls=[https://github.com/sngxpro3/sngxgba/releases/latest/download/SngxGBA.scripting]
+[一键导入 SngxGBA](https://scripting.fun/import_scripts?urls=%5B%22https%3A%2F%2Fgithub.com%2Fsngxpro3%2Fsngxgba%2Freleases%2Flatest%2Fdownload%2FSngxGBA.scripting%22%5D)
 
 或下载 Release 中的 `SngxGBA.scripting` 手动导入 Scripting。
 
